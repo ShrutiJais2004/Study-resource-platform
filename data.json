@@ -1,0 +1,45 @@
+{
+  "users": [
+    {
+      "username": "shruti jais ",
+      "password": "09876",
+      "contact": "9527942441",
+      "dept": "cse"
+    },
+    {
+      "username": "shrutijais23",
+      "password": "12345",
+      "contact": "",
+      "dept": ""
+    },
+    {
+      "username": "shrutijais23",
+      "password": "12345",
+      "contact": "",
+      "dept": ""
+    }
+  ],
+  "resources": [
+    {
+      "title": "web development notes",
+      "subject": "html,css",
+      "description": "Complete notes for frontend development with examples.",
+      "link": "https://drive.google.com/",
+      "date": "5/22/2026, 12:05:19 AM"
+    },
+    {
+      "title": "Web development notes",
+      "subject": "HTML,CSS",
+      "description": "complete frontend develoment notes with example and practical program",
+      "link": "https://drive.google.com/",
+      "date": "5/27/2026, 9:44:38 PM"
+    },
+    {
+      "title": "java programming notes",
+      "subject": "java ",
+      "description": "oop concepts ,inheritance and java programs with output.",
+      "link": "https://drive.google.com/",
+      "date": "5/27/2026, 9:53:25 PM"
+    }
+  ]
+}
